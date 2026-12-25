@@ -1,18 +1,19 @@
-#include <Arduino.h>
+#include <Arduino_H7_Video.h>
+#include <ArduinoGraphics.h>
 
-// put function declarations here:
-int myFunction(int, int);
+Arduino_H7_Video Display(800, 480, GigaDisplayShield);
 
-void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+
+void setup(){
+    Display.begin();
+    Display.beginDraw();
+    Display.background(0,0,0);
+    Display.clear();
+    Display.fill(255,0,0);
+    Display.rect(100,100,200,120);
+    Display.endDraw();
+    
 }
 
-void loop() {
-  // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+void loop(){
 }
