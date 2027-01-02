@@ -1,5 +1,4 @@
 #pragma once
-#include <stdint.h>
 
 #ifdef __cplusplus
 extern "C"{
@@ -7,7 +6,8 @@ extern "C"{
 
 void fatal(const char* e) __attribute__((noreturn));
 //since the status LEDs can only be on or off apparently
-void setLEDColor(bool r, bool g, bool b);
+void setLEDColor(bool _r, bool _g, bool _b);
+void setBlinking(bool _blinking);
 
 #ifdef __cplusplus
 }
